@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f6f3"><title>HireLens | AI Resume Screening</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <a class="brand" href="/"><span class="brand-mark">H</span><span>HireLens</span></a>
+      <div class="side-caption">WORKSPACE</div><div class="side-link active"><span>▦</span> Screen candidates</div>
+      <div class="side-note"><b>Human-led hiring</b><p>Use scores as a starting point. A recruiter reviews every resume and makes every decision.</p></div>
+    </aside>
+    <main>
+      <header class="topbar"><div>Workspace <span>/</span> <b>New screening</b></div><div class="user"><i>R</i><div><b>Recruiter workspace</b><small>Internship project</small></div></div></header>
+      <section class="hero"><div><div class="eyebrow">AI RESUME SCREENING</div><h1>Find the right fit, faster.</h1><p>Compare resumes with a job description and see the qualifications behind each match.</p></div><span class="status">Decision support only</span></section>
+      <section class="form-grid">
+        <article class="card job-card"><div class="card-title"><h2>Job description</h2><span>01 / ROLE</span></div><label for="jobDescription">Paste the job description</label><textarea id="jobDescription" placeholder="Include required skills, education, and years of experience..."></textarea><p class="helper">HireLens will identify role skills, education, and experience requirements.</p></article>
+        <div class="right-column">
+          <article class="card"><div class="card-title"><h2>Candidate resumes</h2><span>02 / PEOPLE</span></div><label class="dropzone" id="dropzone" for="resumeFiles"><span class="upload-icon">↑</span><b>Drop resumes here or <u>browse</u></b><small>PDF, DOCX, TXT, or MD · up to 30 resumes</small><input id="resumeFiles" type="file" multiple accept=".pdf,.docx,.txt,.md"></label><div id="fileList" class="file-list"></div></article>
+          <article class="card standout"><div class="card-title"><h2>Standout features</h2></div><div class="feature"><span>◉</span><div><b>Explainable match score</b><small>See matched and missing qualifications.</small></div></div><div class="feature"><span>↕</span><div><b>Automatic candidate ranking</b><small>Sort a batch by relevance to the role.</small></div></div><button id="analyze" class="primary">Analyze and rank <span>→</span></button><div class="error" id="error" role="alert"></div></article>
+        </div>
+      </section>
+      <section id="results" class="results" hidden><div class="results-heading"><div><div class="eyebrow">SCREENING COMPLETE</div><h2>Candidate ranking</h2><p class="ranking-hint" id="rankingHint"></p></div><button id="export" class="secondary">Export CSV ↓</button></div><div class="stats" id="stats"></div><article class="card requirement-card"><div><b>Job requirements detected</b><div id="requirementSummary" class="requirements"></div></div></article><div id="candidateResults"></div><p class="disclaimer" id="notice"></p></section>
+      <footer>HireLens matches text evidence from the provided resumes. Review original resumes and apply consistent human judgment.</footer>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
